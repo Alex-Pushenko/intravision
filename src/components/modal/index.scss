@@ -1,0 +1,77 @@
+.modal{
+  position: fixed;
+  right: 0;
+  top: 60px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  animation: Modal_animation .5s forwards;
+  width: 50%;
+  height: calc(100vh - 60px);
+  overflow-y: auto
+}
+
+//.modal-open{
+//  overflow: hidden;
+//}
+
+.modal-closing{
+  animation: Modal_reverse_animation;
+}
+
+@keyframes Modal_animation {
+  0% {opacity: 0}
+  100% {opacity: 1}
+}
+
+@keyframes Modal_reverse_animation {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.modal-content{
+  background-color: #ecf3f7;
+  height: 100%;
+}
+
+.modal-header{
+  background-color: #1a4876;
+  min-height: 50px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: white;
+  padding: 0 1rem;
+
+  &__title{
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+
+    &-close{
+      position: absolute;
+      right: .5rem;
+      cursor: pointer;
+      font-size: 30px;
+    }
+
+    &-text, &-subtitle{
+      font-weight: 400;
+      font-size: 20px;
+    }
+  }
+}
+
+.modal-body{
+  background-color: #ecf3f7;
+  flex: 1;
+  padding: 1rem;
+  max-height: none;
+}

@@ -1,0 +1,58 @@
+.table{
+  width: 100%;
+  border-collapse: collapse;
+  color: #525460;
+}
+
+.tasks-table{
+  width: 65%;
+
+  &__thead {
+    text-align: left;
+
+    &-th {
+      padding: 1rem;
+      border-bottom: 1px solid #dae0e7;
+      border-right: 1px solid #dae0e7;
+    }
+  }
+
+  &__tbody{
+    text-align: left;
+    color: #696b75;
+  }
+
+  &__tr{
+    cursor: pointer;
+
+    &-td{
+      padding: 1rem;
+      border-bottom: 1px solid #dae0e7;
+    }
+  }
+}
+.create-button{
+  background-color: #008cf0;
+  border-radius: 25px;
+  padding: 10px 25px;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  max-width: 200px;
+}
+
+.create-task{
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 5rem;
+
+  &__label{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    &-textarea{
+
+    }
+  }
+}
